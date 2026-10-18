@@ -109,3 +109,17 @@ In this first blind challenge of Inheritance, I successfully engineered a secure
 * **Constructor Chaining Calibration:** Deployed explicit `super().__init__()` pipelines to instantly forward brand assignments straight up to the parent wrapper execution nodes.
 * **Polymorphic Logging Overrides:** Overrode base class string blueprints via custom `__str__` models to translate internal identity states into human-readable data layouts.
 *
+
+
+---
+
+## 🌲 Inheritance & Encapsulation: Multitasking Architecture
+
+In this stage, I engineered a secure, multi-layered Fleet Manager system, connecting structural inheritance models with deep encapsulated attributes to drive robust transaction verification rules.
+
+### 🧠 Concepts Mastered & Implemented:
+
+* **Multitasking Attribute Routing:** Coordinated structural pipelines using `super().__init__()` to seamlessly route mixed access parameters (public, protected, and private codes) across base and derived frameworks.
+* **Transactional Exception Firewalls:** Programmed local conditional blocks inside action methods (`earn_fare`) to evaluate dynamic entries and block negative payload injections instantly.
+* **Secure Property Extractions:** Interfaced derived layout controls directly with parental properties (`@property`) to fetch heavily protected private memory spaces securely without system vulnerability.
+*
