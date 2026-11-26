@@ -123,3 +123,14 @@ In this stage, I engineered a secure, multi-layered Fleet Manager system, connec
 * **Transactional Exception Firewalls:** Programmed local conditional blocks inside action methods (`earn_fare`) to evaluate dynamic entries and block negative payload injections instantly.
 * **Secure Property Extractions:** Interfaced derived layout controls directly with parental properties (`@property`) to fetch heavily protected private memory spaces securely without system vulnerability.
 *
+..................
+### 04 | Single Inheritance & Encapsulation: Digital Cashback Wallet
+
+In this stage, I engineered a secure **Digital Cashback Wallet** system, combining **Single Inheritance** with strict **Encapsulation** rules to handle financial transactions and automated cashback rewards.
+
+#### 🛠️ Concepts Mastered & Implemented
+
+* **Single Inheritance & `super()` Binding:** Extended a base `Wallet` class into a specialized `CashbackWallet` child class, cleanly initializing inherited attributes via `super().__init__()`.
+* **Encapsulated State Management:** Protected the core `__balance` attribute inside the parent class, ensuring child methods safely perform deductions and deposits through controlled parent methods (`add_money` and `cut_money`).
+* **Transaction Validation & Overriding:** Implemented input guards to block negative/invalid spend amounts and overrode `__str__` to display clean account summaries.
+*
