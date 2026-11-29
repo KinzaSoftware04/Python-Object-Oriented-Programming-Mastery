@@ -134,3 +134,16 @@ In this stage, I engineered a secure **Digital Cashback Wallet** system, combini
 * **Encapsulated State Management:** Protected the core `__balance` attribute inside the parent class, ensuring child methods safely perform deductions and deposits through controlled parent methods (`add_money` and `cut_money`).
 * **Transaction Validation & Overriding:** Implemented input guards to block negative/invalid spend amounts and overrode `__str__` to display clean account summaries.
 *
+..............
+05 | Multilevel Inheritance & Overriding: E-Commerce Escrow & Payout System
+
+In this stage, I architected a 3-tier E-Commerce Escrow & Seller Payout System (PlatformUser → Merchant → VerifiedProMerchant), demonstrating how real-world platforms process vendor commissions, automated loyalty bonuses, and encapsulated wallet transactions across multiple inheritance levels. 
+
+🛠️ Concepts Mastered & Implemented
+
+3-Level Multilevel Inheritance & super() Chaining: Built a clean three-tier class hierarchy passing initialization data and parent behaviors upward using super().__init__() and super().order_amount(). 
+
+Method Overriding Across Tiers: Overrode order_amount() and __str__() across child classes so each tier executes its specialized logic (commission deduction in Merchant, loyalty cashback bonus in VerifiedProMerchant) without duplicating base code. 
+
+Cross-Tier Encapsulation & Validation: Protected __wallet as private in the grandparent class with @property read access and controlled credit_wallet() / debit_wallet() methods, while keeping _email and _commission_rate protected across subclasses.
+.
